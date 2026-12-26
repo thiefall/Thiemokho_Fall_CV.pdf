@@ -1,127 +1,151 @@
 <div align="center">
 
-# Hi, I'm Thiemokho Fall 👋
+# Thiemokho Fall
 
-### Applied AI & Scientific Machine Learning Researcher
+### Mathematician · Geospatial Data Scientist · AI Researcher
 
-*Bridging mathematical modeling, machine learning and scientific data to understand complex systems*
+*Mathematical modeling, machine learning and multi-source data fusion for Earth sciences and environmental monitoring.*
 
 📍 Dakar, Senegal
 
 [![Email](https://img.shields.io/badge/Email-thiemokhofall381%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:thiemokhofall381@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-thiemokho--fall-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/thiemokho-fall-6908ab1b9)
-[![GitHub](https://img.shields.io/badge/GitHub-thiefall-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/thiefall)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Thiemokho%20Fall-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/thiemokho-fall-6908ab1b9)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.38355-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.38355)
 
 </div>
 
 ---
 
-## 🔭 About me
+## 👋 About me
 
-PhD candidate in **Applied Mathematics** (Mathematical Modeling & Scientific Computing) at UCAD, with an interdisciplinary background spanning **AI, Machine Learning, Deep Learning** and data-driven scientific modeling.
+I'm a mathematician whose research sits between **artificial intelligence, geospatial modeling and scientific computing**. I combine mathematical and statistical modeling, machine learning, deep learning and multi-source data integration to tackle complex problems in Earth sciences and environmental monitoring.
 
-My work sits at the intersection of mathematics and data: I use symbolic regression, explainable ML, deep learning and spatial modeling to turn messy, heterogeneous real-world data satellite imagery, geochemical surveys, climate records  into interpretable, physically meaningful models.
+My day-to-day work is building predictive models and data-processing workflows on heterogeneous geospatial, satellite, geological, geochemical, geophysical and environmental datasets. I also teach, train and communicate science: Python, remote sensing and GIS.
 
-- 🔬 Currently researching **symbolic regression & explainable machine learning** at AIMS Senegal
-- 🧭 Coordinating **MINERALS-AI Senegal**, an interdisciplinary AI + mathematical modeling project
-- 🌍 Working on **spatio-temporal modeling of Sahelian vegetation dynamics** using satellite and climate data
-- 🎓 Teaching assistant in mathematics, algebra and applied mathematics at UCAD
-- 💬 Ask me about: scientific machine learning, model discovery, geospatial AI, uncertainty-aware prediction
+**Research interests**
+
+- 🛰️ Scalable geospatial data processing and Earth observation
+- 🗺️ Spatial machine learning, geostatistics and uncertainty quantification
+- 🔗 Multi-source data fusion
+- 🔍 Explainable AI and symbolic regression
 
 ---
 
-## 🧠 Core expertise
+## 🚀 What I'm working on
 
-| Area | Focus |
+| | |
 |---|---|
-| **Scientific AI** | Scientific ML, Explainable AI, Symbolic Regression, Model Discovery, Uncertainty-Aware Prediction |
-| **Mathematical Modeling** | Numerical analysis, optimization, statistics, spatial modeling, geostatistics, data assimilation |
-| **Machine Learning** | Supervised learning, regression, anomaly detection, feature engineering, spatio-temporal modeling |
-| **Geospatial AI** | Remote sensing, multi-source data fusion, Earth observation, GIS |
-| **Data Engineering** | ETL, scientific data pipelines, cloud infrastructure, reproducible workflows |
+| **MINERALS-AI Senegal** *(2026–2027)* | Scientific coordinator and operational lead of a national research project on AI for mineral exploration, funded by Senegal's Ministry of Higher Education, Research and Innovation (MESRI, ESPOIR-Jeunes Competitive Fund for Impact Research, 25 million FCFA). |
+| **Centre de Suivi Écologique (CSE)** *(2025–present)* | Data scientist in AI and geospatial analysis: satellite imagery workflows, landscape-dynamics monitoring, deep learning for environmental classification, contributions to the SERVIR programme (NASA/USAID). |
+| **Symbolic regression** | Data-derived criteria for post-hoc reranking of candidate equations (see the preprint below). |
 
 ---
 
-## 🛠️ Tech stack
+## 📚 Publications and scientific communications
 
-**Languages**
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![R](https://img.shields.io/badge/-R-276DC3?style=flat-square&logo=r&logoColor=white)
-![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![LaTeX](https://img.shields.io/badge/-LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+| Date | Type | Title | Venue |
+|---|---|---|---|
+| **7–11 Dec 2026** | Scientific communication | *Artificial Intelligence for Gold Exploration: A Case Study in Eastern Senegal* | African Research School on Optimal Transport, AIMS Senegal, Mbour |
+| **2 Dec 2026** | Scientific presentation | *Artificial Intelligence and Multi-Source Data Fusion for Gold Exploration in the Senegalese Basement (Mako Area)* | First Scientific Conference of the Faculty of Science and Technology (JS-UFRSET2026), Iba Der Thiam University of Thiès |
+| **2026** | Preprint | [*Data-derived extrapolation priors for post-hoc Pareto reranking in symbolic regression*](https://arxiv.org/abs/2611.38355), with Y. U. Gaba | arXiv:2611.38355 |
+| **2026** | Conference | *Multi-source Geoscientific Data Fusion, Deep Learning (FCN), and Spatially Constrained Clustering for Predictive Mapping of Gold Potential* | 5th International Conference on Modeling (CIM), Cheikh Anta Diop University, Dakar |
 
-**AI / Machine Learning**
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-
-**Scientific computing**
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-**Data engineering**
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Airflow](https://img.shields.io/badge/-Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-
-**Geospatial**
-![Google Earth Engine](https://img.shields.io/badge/-Google%20Earth%20Engine-4285F4?style=flat-square&logo=googleearth&logoColor=white)
-![QGIS](https://img.shields.io/badge/-QGIS-589632?style=flat-square&logo=qgis&logoColor=white)
-![GeoPandas](https://img.shields.io/badge/-GeoPandas-139C5A?style=flat-square)
-
-**Development**
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+**About the preprint.** It introduces **DDEP**, a post-hoc reranking method for symbolic-regression candidates based on boundary derivatives and local-polynomial estimates derived from the training data. It also studies *Pareto-impostor* configurations and how data-derived and intrinsic model-selection criteria complement each other.
 
 ---
 
-## 🔬 Selected research
+## 💼 Experience
 
-### 🧮 Symbolic Regression & Explainable Machine Learning
-*AIMS Senegal — 2024–2026*
-Using genetic programming (`gplearn`) to discover interpretable analytical relationships directly from data, balancing accuracy against expression complexity to recover physically meaningful models.
+**Scientific Coordinator and Operational Lead, MINERALS-AI Senegal** · *2026–2027*
+- Design of hybrid approaches combining machine learning, deep learning and geostatistics for predictive spatial modeling.
+- Coordination of geological, geochemical, geophysical and remote-sensing data integration.
+- Coordination of interdisciplinary research and development of a decision-support prototype for mineral exploration.
 
-### ⛏️ MINERALS-AI Senegal — Scientific Coordinator
-*MESRI / ESPOIR-Jeunes — 2026–2027*
-Coordinating an interdisciplinary project combining AI, mathematical modeling and multi-source scientific data, with a focus on data fusion, spatial modeling, uncertainty analysis and a prototype decision-support system.
+**Data Scientist, Artificial Intelligence and Geospatial Analysis, Centre de Suivi Écologique (CSE)** · *2025–present*
+- Data-processing workflows for satellite imagery analysis and landscape-dynamics monitoring.
+- Spatiotemporal analysis of vegetation, climate and land-cover variables.
+- Dataset preparation and deep-learning model training for environmental classification and prediction.
+- Contribution to SERVIR (NASA/USAID) activities and to Python and remote-sensing training.
 
-### 🌱 Spatio-temporal Modeling of Sahelian Vegetation Dynamics
-*Centre de Suivi Écologique — 2025–2026*
-Multi-decadal analysis (1984–2025) fusing Landsat NDVI, CHIRPS, ERA5-Land and TerraClimate, with ConvLSTM models and spatial clustering to link climate variables to vegetation dynamics.
-
-### 🛰️ AI-based Data Science for Complex Scientific Systems
-*PanAfrican Mineral Resources — 2025*
-Python workflows integrating geological, geochemical, geophysical and satellite-derived data for anomaly detection and predictive modeling.
-
-> 📄 **Publication:** *Multi-source Geoscientific Data Fusion, Deep Learning (FCN) and Spatially Constrained Clustering for Gold Potential Mapping in the Senegalese Basement (Mako Area)* — 5th International Conference on Modeling (CIM), UCAD. Second author and presenter.
+**Data Scientist, PanAfrican Mineral Resources (PMR)** · *2025*
+- Machine-learning models for spatial prediction from geological, geochemical, geophysical and satellite data.
+- Data-engineering workflows for heterogeneous multi-source datasets.
+- Predictive mapping and assessment of spatial uncertainty.
 
 ---
 
 ## 🎓 Education
 
-- **PhD, Applied Mathematics** — Mathematical Modeling & Scientific Computing, *Cheikh Anta Diop University (UCAD)* — *ongoing*
-- **Cooperative Master in Mathematical Sciences**, Data Science — *AIMS Senegal*, 2024–2026
-- **Master 2, Algebra and Applications** — *Cheikh Anta Diop University (UCAD)*, 2025
+| Year | Degree | Institution |
+|---|---|---|
+| 2026 | **Master's in Data Science.** Thesis: *Symbolic Regression and Explainable Machine Learning* | AIMS Senegal, Mbour |
+| 2025 | **Master's in Mathematics, Algebra and Applications** (Good Honours). Thesis: *Gröbner Bases and Applications* | Cheikh Anta Diop University (UCAD), Dakar |
+| 2021 | **Bachelor's in Mathematics, Physics and Computer Science (MPI)** | Cheikh Anta Diop University (UCAD), Dakar |
 
 ---
 
-## 💼 Experience highlights
+## 🧑‍🏫 Teaching and academic activities
 
-- **Data Scientist / Geospatial AI Research Intern** — Centre de Suivi Écologique *(Oct. 2025 – Apr. 2026)*
-  Earth observation workflows in Python & Google Earth Engine, contributing to SERVIR activities supported by NASA and USAID.
-- **Teaching Assistant / Adjunct Lecturer** — UCAD *(2023–2026)*
-  Mathematics, algebra, linear algebra, Python and applied mathematics; workshops in remote sensing and geospatial data analysis.
+- **Teaching Assistant in Algebra and Data Science Trainer, UCAD** *(2023–2026)*: linear algebra, applied mathematics, Python, remote sensing, GIS and geospatial data analysis; guidance of student projects.
+- **Master's thesis examination committees, ENSMG, UCAD** *(2026)*: predictive mapping of gold, copper and critical-metal potential in the Kédougou-Kéniéba window (Mako-Massawa) and in the Mauritanides (Bakel-Gabou).
 
 ---
 
-## 🌐 Languages
+## 🧪 Selected research projects
 
-🇫🇷 French — Fluent &nbsp;|&nbsp; 🇬🇧 English — Professional working proficiency
+- **Multi-source spatiotemporal modeling**: end-to-end integration of heterogeneous geospatial datasets and predictive modeling with spatial cross-validation.
+- **Symbolic regression and explainable AI**: data-derived criteria for post-hoc reranking of mathematical expressions.
+- **Generative AI and attention mechanisms**: comparative study of attention in NLP and computer vision, focused on interpretability.
+- **Real-time object detection**: YOLOv5-based computer-vision models on video streams.
+
+---
+
+## 🛠️ Tech stack
+
+**Languages and tools**
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/-R-276DC3?style=flat-square&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square)
+![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![LaTeX](https://img.shields.io/badge/-LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**AI and machine learning**
+![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+
+**Geospatial and Earth observation**
+![QGIS](https://img.shields.io/badge/-QGIS-589632?style=flat-square&logo=qgis&logoColor=white)
+![Google Earth Engine](https://img.shields.io/badge/-Google%20Earth%20Engine-4285F4?style=flat-square&logo=googleearth&logoColor=white)
+![GeoPandas](https://img.shields.io/badge/-GeoPandas-139C5A?style=flat-square)
+![Rasterio](https://img.shields.io/badge/-Rasterio-5B5B5B?style=flat-square)
+![Geemap](https://img.shields.io/badge/-Geemap-34A853?style=flat-square)
+![WhiteboxTools](https://img.shields.io/badge/-WhiteboxTools-2E7D32?style=flat-square)
+
+**Data engineering and data mining**
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/-Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Talend](https://img.shields.io/badge/-Talend-FF6D70?style=flat-square&logo=talend&logoColor=white)
+
+**Mathematical modeling:** geostatistics, kriging, stochastic models, spatiotemporal modeling, spatial processes, Bayesian inference, uncertainty quantification, fully convolutional networks (FCNs), topological data analysis (TDA), PCA.
+
+---
+
+## 🏆 Awards and funding
+
+**2026, Awardee, MESRI Competitive Fund for Impact Research (ESPOIR-Jeunes).** MINERALS-AI Senegal was selected through a national competitive call and independent expert evaluation (25,000,000 FCFA).
+
+---
+
+## 🌍 Languages and collaborations
+
+French (fluent) · English (professional working proficiency)
+
+Collaborations: AI, Big Data and Data Science workshops at AIMS Senegal; technical workshops involving CSE, RCMRD and GEO-LDN; scientific collaborations with African and international researchers.
 
 ---
 
@@ -129,8 +153,8 @@ Python workflows integrating geological, geochemical, geophysical and satellite-
 
 ### 📬 Let's connect
 
-I'm always happy to talk about scientific machine learning, model discovery, or AI for complex systems.
+Open to research collaborations in geospatial AI, explainable machine learning and AI for Earth sciences.
 
-[![Email](https://img.shields.io/badge/-Say%20hello-FF5A36?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thiemokhofall381@gmail.com)
+[![Say hello](https://img.shields.io/badge/-Say%20hello-FF5A36?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thiemokhofall381@gmail.com)
 
 </div>
